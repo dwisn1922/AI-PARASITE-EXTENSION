@@ -1,0 +1,14 @@
+{
+  "name": "ai-parasite",
+  "version": "0.1.0",
+  "description": "Proactive AI browser layer that understands websites and helps users without API integrations.",
+  "type": "module",
+  "scripts": {
+    "lint": "node scripts/validate-extension.mjs",
+    "zip": "cd .. && zip -r ai-parasite.zip ai-parasite -x 'ai-parasite/.git/*' 'ai-parasite/node_modules/*'"
+  },
+  "keywords": ["browser-extension", "ai-agent", "web-security", "trust-score", "opensea", "twitter", "faucet"],
+  "author": "DSN",
+  "license": "MIT",
+  "devDependencies": {}
+}

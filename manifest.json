@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AI Parasite — Proactive Web Agent",
+  "version": "0.1.0",
+  "description": "AI layer di atas internet: memahami website, memberi trust score, dan mendeteksi risiko secara realtime tanpa integrasi API.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "css": ["src/styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "src/popup.html", "default_title": "AI Parasite" }
+}
